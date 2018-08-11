@@ -2,7 +2,7 @@ There are a couple ways to install SWEpy in your local environment:
 
 ### 1. Install SWEpy Using Conda (Recommended)
 
-Make sure your ```.condarc``` files reflects the example on the "Before Installing" page
+Make sure your ```.condarc``` files reflects the example on the [Before Installing](https://github.com/wino6687/SWEpy/wiki/Before-Installing) page
 
 ```{python}
 conda install swepy
