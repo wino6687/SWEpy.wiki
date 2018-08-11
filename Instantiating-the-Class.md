@@ -35,3 +35,17 @@ With this information given to the class, you have given SWEpy enough informatio
 * SWEpy will choose grid (N,T,S) based on bounding coordinates 
 
 * the optimal sensor (F11 --> F19) for each year will be used 
+
+You can see all of the optimized choices SWEpy is set to make [here](https://github.com/wino6687/SWEpy/wiki/Scrape_all%28%29-optimized-choices)
+
+## How to scrape an entire grid with no bounding coordinates
+
+SWEpy allows for you to scrape an entire grid (N,T,S) instead of passing bounding coordinates to scrape on. 
+* North = "N"
+* South = "S"
+* Equator = "T"
+
+```{python}
+upper_left = "N"
+lower_right = "N"
+```
