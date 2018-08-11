@@ -10,9 +10,11 @@
 
 [[Setting up Jupyter]]
 
+# Basic Use
+
 [[Instantiating the Class]]
 
-# Basic Use
+[[Automated Workflow -- ```scrape_all()```]]
 
 [[Scrape, Subset, and Concatenate]]
 
