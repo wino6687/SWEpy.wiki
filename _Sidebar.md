@@ -29,3 +29,5 @@
 [[How it Works]]
 
 [[Set up Scraping Session]]
+
+[[Scripting with Wen Scraper]]
