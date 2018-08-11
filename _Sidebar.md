@@ -31,3 +31,7 @@
 [[Set up Scraping Session]]
 
 [[Scripting with Web Scraper]]
+
+# Reference Info
+
+[[Scrape_all() optimized choices]]
