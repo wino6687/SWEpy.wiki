@@ -4,7 +4,6 @@
 ```{python}
 from swepy.nsidcDownloader import nsidcDownloader
 
-## Ways to instantiate nsidcDownloader
 nD = nsidcDownloader.nsidcDownloader(username="user", password="pass", folder=".") ## user/pass combo and folder
 ```
 ## Provide file to download
