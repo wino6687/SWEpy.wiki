@@ -25,3 +25,7 @@
 [[Subsetting files that are already downloaded (get_files2sub)]]
 
 # Customized Web Scraping
+
+[[How it Works]]
+
+[[Set up Scraping Session]]
