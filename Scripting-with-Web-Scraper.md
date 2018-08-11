@@ -1,0 +1,3 @@
+The reason the web scraper forces you to specify file information for each day is because there are so many files available from NSIDC 0630. If you want to have fine tuned control over which files you download, I reccomend using nsidcDownloader directly and scripting around it. 
+
+Solutions can even involve simply building a list of dictionaries to use, or iterating and changing the dictionaries when necessary. 
