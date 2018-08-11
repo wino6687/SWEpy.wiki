@@ -30,4 +30,4 @@
 
 [[Set up Scraping Session]]
 
-[[Scripting with Wen Scraper]]
+[[Scripting with Web Scraper]]
