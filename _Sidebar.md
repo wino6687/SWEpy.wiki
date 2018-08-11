@@ -1,0 +1,24 @@
+# Overview
+
+[[Before Installing]]
+
+[[Dependencies]] 
+
+# Setup
+
+[[Installing]]
+
+[[Setting up Jupyter]]
+
+[[Instantiating the Class]]
+
+# Basic Use
+
+[[Scrape, Subset, and Concatenate]]
+
+# Advanced Use
+
+[[Set Class Parameters after Instantiating the Class (set_params)]]
+
+[[Subsetting files that are already downloaded (get_files2sub)]]
+
