@@ -14,7 +14,7 @@
 
 [[Instantiating the Class]]
 
-[[Automated Workflow ```scrape_all()```]]
+[[Automated Workflow  ```scrape_all()```]]
 
 [[Scrape, Subset, and Concatenate]]
 
