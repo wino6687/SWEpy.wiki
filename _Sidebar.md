@@ -35,5 +35,6 @@
 [[Scripting with Web Scraper]]
 
 # Reference Info
+[[Function Summaries]]
 
 [[Scrape_all() optimized choices]]
