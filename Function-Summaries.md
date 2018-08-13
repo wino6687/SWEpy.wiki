@@ -1,12 +1,13 @@
 # Function Summaries
 Descriptions of included functions
 ```{python}
-swepy = swepy(working_dir, start, end, ll_ul, ll_lr, username, password)
+s1 = swepy(working_dir, start, end, ll_ul, ll_lr, username, password)
 ```
 * Instantiate the class with the working directory path, the start date, the end date, the bounding coordinates, and your Earthdata username and password.
 * Once the class is instantiated, either call scrape_all or call scrape, then subset, then concatenate as desired.
+
 ```{python}
-swepy.set_params(start=None, end=None, username=None, password=None, ul=None, lr=None)
+s1.set_params(start=None, end=None, username=None, password=None, ul=None, lr=None)
 ```
 * Parameters:
 	- start/end: datetime objects
@@ -42,13 +43,6 @@ swepy.scrape_all()
 * Parameters: none, everything needed comes from class instantiation
 * Complete function that downloads, subsets, and concatenates the data
 * Returns: file names of concatenated 19/37 time cubes
-
-```{python}
-swepy.plot_a_day(token)
-```
-* Parameters: mapbox token, everything else comes from the stored concatenated file list
-* Plots a day of data using Mapbox Jupyter
-* Returns: interactive map of inputted data
 
 ```{python}
 swepy.get_file(path, date, channel)
