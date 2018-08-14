@@ -1,12 +1,12 @@
 SWEpy is meant for web scraping, geographically subsetting, and concatenating imagery from the [MEaSUREs CETB](http://nsidc.org/data/nsidc-0630) dataset. 
 
 The basic workflow involves scraping some files, subsetting them, and then concatenating into one single time cube.
-#### SWEpy needs four key things to do this:
-1. Upper Left and Lower Right bounding coordinates
+#### SWEpy needs four key things to be Instantiated:
+1. Upper Left and Lower Right Bounding Coordinates
 
-2. start and end dates 
+2. Start and End Dates 
 
-3. working directory path 
+3. Working directory Path 
 
 4. Username and Password for Earthdata 
 
@@ -38,7 +38,7 @@ With this information given to the class, you have given SWEpy enough informatio
 
 You can see all of the optimized choices SWEpy is set to make [here](https://github.com/wino6687/SWEpy/wiki/Scrape_all%28%29-optimized-choices)
 
-## How to scrape an entire grid with no bounding coordinates
+### How to scrape an entire grid with no bounding coordinates
 
 SWEpy allows for you to scrape an entire grid (N,T,S) instead of passing bounding coordinates to scrape on. 
 * North = "N"
