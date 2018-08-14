@@ -6,8 +6,8 @@ In order to use SWEpy for web scraping, you must have [Earthdata Credentials](ht
 Your ```.condarc``` must contain the following channels:
 ```
 channels:
-- conda-forge
-- wino6687
-- defaults
+    - conda-forge
+    - wino6687
+    - defaults
 ```
 
