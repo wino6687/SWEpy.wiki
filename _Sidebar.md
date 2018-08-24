@@ -26,6 +26,8 @@
 
 [[Subsetting files that are already downloaded (get_files2sub)]]
 
+[[Downscaling imagery and using safe_subract()]]
+
 # Customized Web Scraping
 
 [[How it Works]]
