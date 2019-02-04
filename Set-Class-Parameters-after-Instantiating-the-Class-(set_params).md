@@ -1,4 +1,4 @@
-The set_params function can be useful if you want to either change or add information that was previously not instantiated with the class.
+If you need to add or change class parameters that are set during class instantiation, you can use their given '''set''' functions.
 
 You can change the:
 * start and end dates
@@ -6,9 +6,13 @@ You can change the:
 * upper left and lower right bounding coordinates
 
 ```{python}
-swepy = swepy(os.getcwd(), start = start, end = end, username = username, password = password)
+swepy = swepy(os.getcwd())
 
-swepy.set_params(ul = [-145, 66], lr = [-166, 73]
+swepy.set_grid(ul = [-145, 66], lr = [-166, 73]
+
+swepy.set_login(username = "Test", password = "Test")
+
+swepy.set_dates(start = datetime.date(2010,1,1), end = datetime.date(2010,2,1)
 ```
 
 ## Example Use Cases: 
@@ -18,7 +22,7 @@ swepy.set_params(ul = [-145, 66], lr = [-166, 73]
 If you scraped the entire North grid, but then you decide you want to subset to your study area, you can pass bounding coordinates using the ```set_params()``` function.
 
 ```{python}
-swepy.set_params(ul = [-145,66], lr = [-166, -16])
+swepy.set_grid(ul = [-145,66], lr = [-166, -16])
 ```
 
 Then you can go ahead and have swepy subset the data you  downloaded: 
