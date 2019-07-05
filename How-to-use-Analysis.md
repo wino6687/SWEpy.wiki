@@ -1,0 +1,3 @@
+SWEpy's Analysis module is a growing and changing piece of SWEpy. It offers some basic functionality to quickly find the date of melt onset of each year for every pixel, the length of each summer by pixel, and other growing analysis tasks. The module also gives the user the ability to quickly view information gained with the provided functionality. 
+
+The idea behind this module is to make it easier to gain a quick understanding of a study area without getting into more complex analysis. The following wiki pages will show some example functionality that can be done with the SWEpy Analysis module.
