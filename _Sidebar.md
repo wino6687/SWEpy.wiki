@@ -48,6 +48,8 @@
 
 [[Melt Onset Analysis]]
 
+[[Plotting Functions]]
+
 # Reference Info
 [[Function Summaries]]
 
