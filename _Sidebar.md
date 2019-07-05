@@ -46,6 +46,8 @@
 
 [[How to use Analysis]]
 
+[[Melt Onset Analysis]]
+
 # Reference Info
 [[Function Summaries]]
 
