@@ -22,3 +22,5 @@ Once you have your DataFrame, you can use the ```melt_date_year()``` function to
 ```
 year_df = a.melt_date_year(df)
 ```
+
+See the plotting page of the Analysis section for an example of plotting this. 
