@@ -5,8 +5,8 @@ This is done by taking each pixel as a time series, then running through every y
 When the pool finished processing, a DataFrame is returned that contains a row for each date in the time series, and a corresponding count for how many pixels reached zero on that day. 
 
 ```
-df1 = a.count_melt_onset()
-df1.head()
+df = a.count_melt_onset()
+df.head()
 
 	time	count
 0	1993-01-01	2
