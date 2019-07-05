@@ -16,3 +16,9 @@ df.head()
 4	1993-01-05	0
 
 ```
+
+Once you have your DataFrame, you can use the ```melt_date_year()``` function to create a simple dictionary with each key being a year and each value being the DataFrame of values. This makes for easy plotting and comparison. 
+
+```
+year_df = a.melt_date_year(df)
+```
